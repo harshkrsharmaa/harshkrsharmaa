@@ -1,9 +1,5 @@
 <h1 align="center">Hi 👋, I'm Harsh Kr Sharma</h1>
-<h3 align="center">Aspiring Tech Enthusiast | Full Stack Developer | AI + Cybersecurity Enthusiast</h3>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=abhishekkcrs&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
-</p>
+<h3 align="center">Aspiring Tech Enthusiast | Full Stack Developer | AI + Cybersecurity Enthusiast | SRE </h3>
 
 ---
 
@@ -11,7 +7,7 @@
 
 🚀 Dreaming of building my own rocket one day, with a strong passion for **space**, **innovation**, and **technology that scales**.
 
-🎓 B.Tech in AI(GLBITM) | B.Sc. CS (University of Delhi)
+🎓 B.Tech in AI(GLBITM) | B.Sc
 
 ---
 
@@ -40,18 +36,17 @@
 
 ### 📜 Certifications
 
-- DeepLearning.AI – AI for Everyone
 - Google – Generative AI
 - Cisco – Cybersecurity Essentials
 
 ---
 
 ### 🏆 Achievements
-
-- 🥇 **Winner**, Yukti 2025 (GLBITM Innovation Fest)  
+ 
 - ✅ Solved **400+ Leetcode** problems  
 - 🧠 Cleared **TCS CodeVita Season 12** Round 1  
 - 💻 **Participant**, Hackaccino 3.0 (Bennett University)
+- Research Paper on CNN
 
 ---
 
